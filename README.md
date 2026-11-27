@@ -2,11 +2,6 @@
 
 Aplicación Next.js + TypeScript para crear, editar, eliminar, filtrar y cambiar el estado de tareas. Los datos se guardan en una base SQLite local.
 
-## Ubicación del proyecto
-
-```text
-C:\Users\uriel\Documents\Codex\2026-09-29\quiero-que-construyas-una-aplicaci-n
-```
 
 ## Ejecutar localmente
 
